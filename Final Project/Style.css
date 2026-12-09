@@ -1,0 +1,124 @@
+body {
+ background-image:url(Images/Background.jpg);
+ background-size: cover;
+  font-family:'Times New Roman', Times, serif;
+  text-align: center;
+  color: #fa0808;
+  margin: 0;}
+
+header {
+  background-image: url(Images/Header\ Background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: red;
+  text-align: center;
+  font-family: "papyrus", fantasy;
+  padding: 30px;
+}
+
+
+h1 {text-align: center;
+    align-items: center;}
+
+h2 {text-align: center;
+  align-items: center;}
+
+.welcome {
+font-style: italic;
+text-decoration: wavy;
+color: red;
+background-color: #222222;
+}
+
+nav {
+  background-color: #222222;
+  padding: 15px;
+  text-align: center;
+
+}
+
+a:link {
+  color: #fa0808;
+}
+a:visited {color:#fa0808
+}
+
+nav a:hover {
+  color: white;
+  text-decoration: wavy;
+  margin: 0 12px;
+}
+
+nav a:hover {
+  text-decoration:solid;
+}
+
+#list {text-align: left;}
+
+#about {font-family: "papyrus", fantasy;
+      color: #000000;
+}
+
+#details {font-family: "papyrus", fantasy;
+      color: #000000;
+}
+
+#featured {font-family: "papyrus", fantasy;
+      color: #000000;
+}
+
+.dicecard {
+  background-image: url(Images/D20.png);
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #720a0a;
+  box-shadow: 0 0 16px red;
+  border-radius: 8px;
+  align-items: center;
+  margin: 20px;
+  padding: 20px;
+}
+#roll-btn {
+  background-image: url(Images/Stone\ Button.jpg);
+  color: #fa0808;
+  text-shadow: 0 0 12px #720a0a;
+  font-family: "papyrus", fantasy;
+  font-size: large;
+  box-shadow: 0 0 10px red;
+  border: 1px solid #720a0a;
+  border-radius: 8px;
+  scale: 150%;
+}
+
+
+#diceroll {font-family: "papyrus", fantasy;
+      color: #f5efef;
+      text-shadow: 0px 0px 6px rgb(0, 0, 0.95);
+       text-shadow: 0px 0px 6px rgb(0, 0, 0.95);
+    }
+
+
+.card {
+  background-image: url(Images/old\ paper.jpg);
+  background-size: cover;
+  border: 1px solid #725a0a;
+  align-items: center;
+  margin: 20px;
+  padding: 20px;
+}
+
+image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: black;
+}
+
+footer {
+  background-color: #434548;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

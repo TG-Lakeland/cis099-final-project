@@ -1,0 +1,82 @@
+body {
+  background-image: url(Images/Tavern.jpg);
+  background-size: cover;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+#home{
+position:absolute;
+transform: scale(60%) translateX(-400px);
+background-image: url(Images/Woodbutton.jpg);
+border: 1px solid #6e5101;
+}
+
+
+.classcard {
+  background-image: url(Images/old\ paper.jpg);
+  background-size: cover;
+  border: 1px solid #725a0a;
+  align-items: center;
+  width: 70vw;
+  height: 160vh;
+  margin: auto;
+  padding-top: 10px;
+  padding-bottom: 25px;
+  scale: 70%;
+  transform: translateY(-160px);
+}
+
+header {
+  color: white;
+  font-family: "papyrus", fantasy;
+  font-size: large;
+  align-items: center;
+  text-align: center;
+  scale: 400%;
+  padding-top: 30px;
+  padding-bottom: 5px;
+}
+
+#title {
+  scale: 160%;
+  text-align: center;
+  justify-items: center;
+  margin: 0;
+}
+
+#bio {
+  scale: 130%;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+#next-btn {
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  scale: 150%;
+  display: block;
+  margin: 0 auto;
+}
+
+#Picture {
+  scale: 75%;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  margin: 0 auto;
+}
+
+button {
+  background-image: url(Images/Woodbutton.jpg);
+  color: black;
+  font-family: "papyrus", fantasy;
+  font-size: large;
+}

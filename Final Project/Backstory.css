@@ -1,0 +1,96 @@
+body {
+  background-image:url(Images/BackstoryBackground.jpg);
+  background-size: cover;
+
+}
+
+#home{
+position:absolute;
+transform: scale(60%) translateX(-400px);
+background-image: url(Images/Woodbutton.jpg);
+border: 1px solid #6e5101;
+}
+
+
+header {
+  color: white;
+  font-family: "papyrus", fantasy;
+  font-size: large;
+  align-items: center;
+  text-align: center;
+  scale: 250%;
+  transform: translateY(50%);
+}
+
+h1 {
+  color: white;
+  font-family: "papyrus", fantasy;
+  font-size: large;
+  align-items: center;
+  text-align: center;
+  transform: translateY(-50px);
+  scale: 180%;
+}
+
+label {
+  color: white;
+  font-family: "papyrus", fantasy;
+  font-size: 160%;
+}
+
+button {
+  background-image: url(Images/gembutton.jpg);
+  transform: translateX(730%) scale(190%);
+  color: white;
+  font-family: "papyrus", fantasy;
+
+}
+
+input{
+  scale: 120%;
+  transform: scaleX(250%) scaleY(250%) translatex(60px);
+  font-family: "papyrus", fantasy;
+}
+
+.input {
+  background-image: url(Images/old\ paper.jpg);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #725a0a;
+  justify-content: center;
+  transform: translateY(-180px);
+  margin: 200px;
+  padding: 100px;
+  scale: 80%;
+}
+
+.backstory {
+  background-image: url(Images/old\ paper.jpg);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  border: 1px solid #725a0a;
+  justify-content: center;
+  transform: translateY(-380px);
+  margin: 100px;
+  padding: 200px;
+  scale: 80%;
+}
+
+p {
+  color: white;
+  font-family: "papyrus", fantasy;
+  font-size: larger;
+  text-align: center;
+  scale: 140%;
+  display: block;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  justify-content: center;
+  max-width: 100%;
+}

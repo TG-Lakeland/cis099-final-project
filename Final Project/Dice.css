@@ -1,0 +1,74 @@
+body {
+  background-image: url(Images/Dicebackground.jpg);
+  background-size: cover;
+  margin: 0;
+}
+
+.dicecard {
+  background-image: url(Images/D20.png);
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #720a0a;
+  box-shadow: 0 0 16px red;
+  border-radius: 8px;
+  align-items: center;
+  margin: 200px;
+  padding: 200px;
+
+}
+#roll-btn {
+  background-image: url(Images/Stone\ Button.jpg);
+  color: #fa0808;
+  text-shadow: 0 0 12px #720a0a;
+  font-family: "papyrus", fantasy;
+  font-size: large;
+  box-shadow: 0 0 10px red;
+  border: 1px solid #720a0a;
+  border-radius: 8px;
+  scale: 150%;
+  display: block;
+  margin: 0 auto;
+  
+}
+
+
+#diceroll {font-family: "papyrus", fantasy;
+  color: #f5efef;
+  text-shadow: 0px 0px 6px rgb(0, 0, 0.95);
+  text-shadow: 0px 0px 6px rgb(0, 0, 0.95);
+  scale: 100%;
+  align-items: center;
+}
+
+#home{
+position:absolute;
+transform: scale(60%) translateX(-400px);
+background-image: url(Images/Woodbutton.jpg);
+border: 1px solid #6e5101;
+}
+
+header {
+  color: white;
+  font-family: "papyrus", fantasy;
+  font-size: large;
+  align-items: center;
+  text-align: center;
+  scale: 400%;
+  padding-top: 50px;
+  padding-bottom: 5px;
+}
+
+#results {
+  font-size: 100px;
+  align-items: center;
+  text-align: center;
+  scale: 250%;
+}
+
+#message {
+  font-size: 30px;
+  align-items: center;
+  text-align: center;
+  scale: 190%;
+}
+
